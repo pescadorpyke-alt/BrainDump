@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BrainDump</string>
+
+    <string name="dump_placeholder">what\'s on your mind?</string>
+    <string name="dump_notes_count">%d note</string>
+    <string name="dump_notes_count_plural">%d notes</string>
+    <string name="dump_search_placeholder">notes, tags…</string>
+    <string name="dump_focus_mode">focus mode</string>
+    <string name="dump_note_deleted">note deleted</string>
+    <string name="dump_undo">undo</string>
+
+    <string name="menu_pin">pin</string>
+    <string name="menu_unpin">unpin</string>
+    <string name="menu_tags">tags</string>
+    <string name="menu_reminder">set reminder</string>
+    <string name="menu_edit">edit</string>
+    <string name="menu_move_folder">move to folder</string>
+    <string name="menu_delete">delete</string>
+    <string name="menu_share_list">create shared list</string>
+
+    <string name="settings_title">settings</string>
+    <string name="settings_behavior">behavior</string>
+    <string name="settings_sort_oldest">sort oldest first</string>
+    <string name="settings_sort_oldest_sub">reverses note list order</string>
+    <string name="settings_haptic">haptic feedback</string>
+    <string name="settings_haptic_sub">vibration when deleting a note</string>
+    <string name="settings_appearance">appearance</string>
+    <string name="settings_theme">theme</string>
+    <string name="settings_accent">accent color</string>
+    <string name="settings_font_size">text size</string>
+    <string name="settings_font_family">font style</string>
+    <string name="settings_language">language</string>
+    <string name="settings_language_sub">português / english</string>
+    <string name="settings_data">data</string>
+    <string name="settings_export_txt">export as .txt</string>
+    <string name="settings_export_txt_sub">one note per block, separated by ---</string>
+    <string name="settings_export_json">export as .json</string>
+    <string name="settings_export_json_sub">structured format with all fields</string>
+    <string name="settings_import">import file</string>
+    <string name="settings_import_sub">accepts .txt or .json exported by the app</string>
+    <string name="settings_backup">backup now</string>
+    <string name="settings_backup_sub">saves .json to Braindump/backups</string>
+    <string name="settings_security">security</string>
+    <string name="settings_panic">panic mode</string>
+    <string name="settings_panic_sub">wipes everything in emergencies</string>
+    <string name="settings_account">account</string>
+    <string name="settings_logout">sign out</string>
+    <string name="lang_pt">português</string>
+    <string name="lang_en">english</string>
+
+    <!-- Widget -->
+    <string name="widget_description">quick access to braindump</string>
+</resources>

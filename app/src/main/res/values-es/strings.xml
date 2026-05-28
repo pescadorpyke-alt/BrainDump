@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BrainDump</string>
+
+    <!-- DumpScreen -->
+    <string name="dump_placeholder">¿qué tienes en mente?</string>
+    <string name="dump_notes_count">%d nota</string>
+    <string name="dump_notes_count_plural">%d notas</string>
+    <string name="dump_search_placeholder">notas, etiquetas…</string>
+    <string name="dump_focus_mode">modo enfoque</string>
+    <string name="dump_note_deleted">nota eliminada</string>
+    <string name="dump_undo">deshacer</string>
+
+    <!-- Note menu -->
+    <string name="menu_pin">fijar</string>
+    <string name="menu_unpin">desfijar</string>
+    <string name="menu_tags">etiquetas</string>
+    <string name="menu_reminder">establecer recordatorio</string>
+    <string name="menu_edit">editar</string>
+    <string name="menu_move_folder">mover a carpeta</string>
+    <string name="menu_delete">eliminar</string>
+    <string name="menu_share_list">crear lista compartida</string>
+
+    <!-- Settings -->
+    <string name="settings_title">configuración</string>
+    <string name="settings_behavior">comportamiento</string>
+    <string name="settings_sort_oldest">ordenar del más antiguo</string>
+    <string name="settings_sort_oldest_sub">invierte el orden de la lista de notas</string>
+    <string name="settings_haptic">vibración háptica</string>
+    <string name="settings_haptic_sub">vibración al eliminar una nota</string>
+    <string name="settings_appearance">apariencia</string>
+    <string name="settings_theme">tema</string>
+    <string name="settings_accent">color de acento</string>
+    <string name="settings_font_size">tamaño de texto</string>
+    <string name="settings_font_family">estilo de fuente</string>
+    <string name="settings_language">idioma</string>
+    <string name="settings_language_sub">español / english</string>
+    <string name="settings_data">datos</string>
+    <string name="settings_export_txt">exportar como .txt</string>
+    <string name="settings_export_txt_sub">una nota por bloque, separadas por ---</string>
+    <string name="settings_export_json">exportar como .json</string>
+    <string name="settings_export_json_sub">formato estructurado con todos los campos</string>
+    <string name="settings_import">importar archivo</string>
+    <string name="settings_import_sub">acepta .txt o .json exportados por la app</string>
+    <string name="settings_backup">hacer copia ahora</string>
+    <string name="settings_backup_sub">guarda .json en Braindump/backups</string>
+    <string name="settings_security">seguridad</string>
+    <string name="settings_panic">modo pánico</string>
+    <string name="settings_panic_sub">borra todo en emergencias</string>
+    <string name="settings_account">cuenta</string>
+    <string name="settings_logout">salir</string>
+    <string name="lang_pt">português</string>
+    <string name="lang_en">english</string>
+
+    <!-- Widget -->
+    <string name="widget_description">acceso rápido a braindump</string>
+
+    <!-- Stats -->
+    <string name="stats_title">estadísticas</string>
+    <string name="stats_streak">días seguidos</string>
+    <string name="stats_today">hoy</string>
+    <string name="stats_weekly">últimos 7 días</string>
+    <string name="stats_monthly">actividad mensual</string>
+    <string name="stats_tags">etiquetas más usadas</string>
+    <string name="stats_by_folder">por carpeta</string>
+    <string name="stats_pro_feature">función Pro</string>
+    <string name="stats_longest_note">nota más larga</string>
+
+    <!-- Canvas -->
+    <string name="canvas_share_title">Compartir Canvas</string>
+    <string name="canvas_export_error">Error al exportar canvas</string>
+
+    <!-- Pro / Paywall -->
+    <string name="pro_badge">PRO</string>
+    <string name="pro_subscribe">suscribirse US$ 1/mes</string>
+    <string name="pro_feature_locked">función Pro — suscríbete para desbloquear</string>
+
+    <!-- Note actions -->
+    <string name="action_copy">copiar</string>
+    <string name="note_copied">nota copiada ✓</string>
+    <string name="action_fullscreen">modo enfoque</string>
+
+    <!-- Voice -->
+    <string name="voice_recorded">Audio grabado</string>
+    <string name="voice_save">Guardar Audio</string>
+    <string name="voice_transcribe">Transcribir con IA</string>
+    <string name="voice_discard">Descartar</string>
+</resources>

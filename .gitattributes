@@ -1,0 +1,15 @@
+# Normaliza line endings — evita ruído de CRLF/LF entre Windows e CI.
+* text=auto eol=lf
+
+# Scripts que precisam manter o eol específico
+*.bat       text eol=crlf
+gradlew     text eol=lf
+
+# Binários — nunca normalizar
+*.jar       binary
+*.png       binary
+*.jpg       binary
+*.webp      binary
+*.ttf       binary
+*.keystore  binary
+*.jks       binary

@@ -1,0 +1,34 @@
+# ── Android / Gradle ──────────────────────────────────────────────────────
+*.iml
+.gradle/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# ── IDE ───────────────────────────────────────────────────────────────────
+.idea/
+.DS_Store
+
+# ── Segredos (NÃO commitar) ────────────────────────────────────────────────
+# Firebase config — contém API key do projeto. Use google-services.json.example
+# como referência e baixe o seu do Firebase Console.
+app/google-services.json
+
+# Assinatura release
+*.jks
+*.keystore
+keystore.properties
+
+# Chaves de API / env (defensivo — backend tem o próprio .gitignore também)
+.env
+.env.*
+!.env.example
+**/service-account.json
+secrets.properties
+
+# ── Backend Node ────────────────────────────────────────────────────────────
+node_modules/
+dist/
+*.log

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Use a Theme.AppCompat theme to be compatible with AppCompatActivity -->
+    <style name="Theme.BrainDump" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Status bar and navigation bar colors can be handled by Compose enableEdgeToEdge() -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>
